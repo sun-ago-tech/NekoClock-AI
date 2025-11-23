@@ -1,0 +1,7 @@
+{
+  "name": "NekoClock AI",
+  "description": "An AI-powered app that edits a cat photo to hold a signboard and displays the real-time clock on it.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
